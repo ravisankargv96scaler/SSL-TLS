@@ -1,0 +1,5 @@
+{
+  "name": "29-SSL/TLS Interactive Guide",
+  "description": "An interactive educational visualization of how SSL/TLS security works, featuring handshake simulations, encryption labs, and MITM attack demos.",
+  "requestFramePermissions": []
+}
